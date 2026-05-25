@@ -1,4 +1,5 @@
-package exercicio1;//Exercício 1 — Lista de convidados
+package exercicio1;
+//Exercício 1 — Lista de convidados
 //Crie um programa que:
 //     Cadastre 5 convidados;
 //     Exiba todos os convidados;
